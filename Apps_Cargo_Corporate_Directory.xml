@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<YealinkIPPhoneDirectory>
+    <Title>Apps Cargo Directory</Title>
+    <Prompt>Apps Cargo Directory</Prompt>
+
+    <DirectoryEntry>
+        <Name>MRIDUL</Name>
+        <Telephone>161</Telephone>
+    </DirectoryEntry>
+
+    <DirectoryEntry>
+        <Name>HARPREET</Name>
+        <Telephone>147</Telephone>
+    </DirectoryEntry>
+
+    <DirectoryEntry>
+        <Name>ASHISH</Name>
+        <Telephone>143</Telephone>
+    </DirectoryEntry>
+
+    <DirectoryEntry>
+        <Name>RIMA</Name>
+        <Telephone>123</Telephone>
+    </DirectoryEntry>
+
+    <DirectoryEntry>
+        <Name>KIRAN</Name>
+        <Telephone>121</Telephone>
+    </DirectoryEntry>
+</YealinkIPPhoneDirectory>
